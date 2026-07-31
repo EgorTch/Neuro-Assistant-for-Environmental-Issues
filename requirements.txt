@@ -1,0 +1,8 @@
+jupyter
+langchain
+langchain-community
+chromadb
+sentence-transformers
+faiss-cpu
+openai
+pypdf
