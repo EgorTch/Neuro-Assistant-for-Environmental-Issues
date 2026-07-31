@@ -11,8 +11,6 @@ This system uses **Retrieval-Augmented Generation (RAG)** to provide accurate, f
 - **Vector Database:** (e.g., FAISS, ChromaDB, or Pinecone) for semantic search
 - **Embeddings:** (e.g., Sentence-Transformers) for converting text into vectors
 
-*(Если вы использовали LangChain или OpenAI, укажите это конкретнее, чтобы выделиться перед HR).*
-
 ## 📊 Key Features
 - **Knowledge Base:** Responds only based on provided documents and facts.
 - **Semantic Search:** Finds the most relevant information chunks for the user's query.
